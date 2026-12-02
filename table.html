@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <style> table, tr, th, td {
+        border: 1px solid black;
+        text-align: center;
+        background-color: brown;
+    }
+    
+    body {
+        background-color: antiquewhite;
+    }
+    
+    td {
+        color: azure;
+    }
+    
+    th {
+        font-size: medium;
+        color: rgb(236, 205, 28);
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    }
+    .merged {
+    background-color: rgb(6, 103, 189);
+    color: brown;
+}
+    tr:hover td {
+        background-color: black;
+        color: yellow;
+        cursor: pointer;
+    }
+    </style>
+   <table style="width: 90%; height: 200px;">
+    <tr> 
+        <th>S. NO</th>
+        <th>NAME</th>
+        <th>DESIGNATION</th>
+        <th>SALARY</th>
+    </tr>
+
+    <tr>
+        <td>1</td>
+        <td>Ahmed</td>
+        <td>CEO</td>
+        <td>99,000</td>
+    </tr>
+
+    <tr>
+        <td>2</td>
+        <td>Zahid</td>
+        <td rowspan="2" class="merged">Manager</td>
+        <td rowspan="2" class="merged">90,000</td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>Subhan</td>
+
+    </tr>
+    <tr>
+        <td>4</td>
+        <td>Shehzad</td>
+        <td>Employe</td>
+        <td>50,000</td>
+    </tr>
+    <tr>
+        <td>5</td>
+        <td>Faisal</td>
+        <td>Tea Boy</td>
+        <td>30,000</td>
+    </tr>
+    <tr>
+        <td colspan="4" style="background-color: brown; ">Company's Data</td>
+    </tr>
+
+</table>
+
+</body>
+</html>

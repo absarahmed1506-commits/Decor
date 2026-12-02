@@ -1,0 +1,23 @@
+h1{
+    color: rgb(255, 191, 0);
+    text-align: center;
+    border: 3px rgb(161, 192, 233) dotted;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    background-color: rgb(139, 6, 6);
+}
+
+p{
+    color: aliceblue;
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+}
+
+img{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+}
